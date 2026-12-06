@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="form-action 'none'" />
+    <title>Request service | Lio’s Mobile Detailing</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <b>Lio’s Mobile Detailing</b>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a><a href="services.html">Services</a
+        ><a href="request.html" aria-current="page">Request service</a>
+      </nav>
+    </header>
+    <main id="main">
+      <h1>Request a detailing appointment</h1>
+      <section id="expectations">
+        <h2>Purpose and Expectations</h2>
+
+        <p>
+          Use this form to request a mobile auto detailing appointment for your
+          vehicle. This service is intended for vehicle owners who want
+          detailing completed at their home or workplace.
+        </p>
+
+        <p>
+          <strong>Estimated time:</strong> 3–5 minutes. Fields marked with an
+          asterisk (*) are required. All other fields are optional.
+        </p>
+
+        <p>
+          <strong>What happens next:</strong> The business would review your
+          request and contact you to discuss availability and pricing.
+          Submitting this form does not confirm an appointment.
+        </p>
+
+        <p>
+          <strong>Privacy notice:</strong> This is a classroom prototype and
+          does not send or store information. Use fictional test information
+          only. Do not enter real personal or payment information.
+        </p>
+      </section>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Contact Information</legend>
+
+          <p class="help">
+            Provide your contact information so we can follow up about your
+            detailing request. Fields marked with * are required.
+          </p>
+
+          <div class="field">
+            <label for="customer-name"> Full name * </label>
+
+            <input
+              type="text"
+              id="customer-name"
+              name="customer_name"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="email"> Email address * </label>
+
+            <p class="help" id="email-help">Example: name@somewhere.com</p>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              aria-describedby="email-help"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="phone"> Phone number (optional) </label>
+
+            <p class="help" id="phone-help">Example: 480-555-0123</p>
+
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              autocomplete="tel"
+              aria-describedby="phone-help"
+            />
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Vehicle and Service Details</legend>
+
+          <p class="help">
+            Tell us about your vehicle and the type of detailing you need.
+            Fields marked with * are required.
+          </p>
+
+          <div class="field">
+            <label for="vehicle-type"> Vehicle type * </label>
+
+            <select id="vehicle-type" name="vehicle_type" required>
+              <option value="">Select a vehicle type</option>
+              <option value="sedan">Sedan or coupe</option>
+              <option value="suv">SUV or crossover</option>
+              <option value="truck">Pickup truck</option>
+              <option value="van">Van or minivan</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="vehicle-model"> Vehicle make and model * </label>
+
+            <p class="help" id="vehicle-model-help">
+              Example: Toyota Camry or Ford F-150. Maximum 60 characters.
+            </p>
+
+            <input
+              type="text"
+              id="vehicle-model"
+              name="vehicle_model"
+              autocomplete="off"
+              maxlength="60"
+              aria-describedby="vehicle-model-help"
+              required
+            />
+          </div>
+
+          <fieldset>
+            <legend>Detailing service *</legend>
+
+            <p class="help" id="service-help">
+              Select the service you are interested in.
+            </p>
+
+            <label class="choice">
+              <input
+                type="radio"
+                name="service"
+                value="exterior"
+                aria-describedby="service-help"
+                required
+              />
+              Exterior detailing
+            </label>
+
+            <label class="choice">
+              <input type="radio" name="service" value="interior" />
+              Interior detailing
+            </label>
+
+            <label class="choice">
+              <input type="radio" name="service" value="full" />
+              Full interior and exterior detailing
+            </label>
+          </fieldset>
+
+          <div class="field">
+            <label for="condition"> Vehicle condition (optional) </label>
+
+            <p class="help" id="condition-help">
+              Choose the option that best describes your vehicle's cleaning
+              needs.
+            </p>
+
+            <select
+              id="condition"
+              name="condition"
+              aria-describedby="condition-help"
+            >
+              <option value="">Select a condition</option>
+              <option value="routine">Routine cleaning</option>
+              <option value="heavy_dirt">Heavy dirt or buildup</option>
+              <option value="pet_hair">Pet hair removal</option>
+              <option value="unsure">Not sure</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Appointment Preferences</legend>
+
+          <p class="help">
+            Tell us when and where you would prefer your detailing service.
+            Appointments are subject to availability. Fields marked with * are
+            required.
+          </p>
+
+          <div class="field">
+            <label for="appointment-date"> Preferred appointment date * </label>
+
+            <p class="help" id="date-help">
+              Choose a future date. Your requested date is not a confirmed
+              appointment.
+            </p>
+
+            <input
+              type="date"
+              id="appointment-date"
+              name="appointment_date"
+              aria-describedby="date-help"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="arrival-window"> Preferred arrival window * </label>
+
+            <select id="arrival-window" name="arrival_window" required>
+              <option value="">Select an arrival window</option>
+
+              <option value="morning">Morning (8 AM - 11 AM)</option>
+
+              <option value="midday">Midday (11 AM - 2 PM)</option>
+
+              <option value="afternoon">Afternoon (2 PM - 5 PM)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="service-zip"> Service ZIP code * </label>
+
+            <p class="help" id="zip-help">
+              Enter the five-digit ZIP code where detailing would take place.
+              Example: 85225.
+            </p>
+
+            <input
+              type="text"
+              id="service-zip"
+              name="service_zip"
+              inputmode="numeric"
+              autocomplete="postal-code"
+              pattern="[0-9]{5}"
+              maxlength="5"
+              aria-describedby="zip-help"
+              title="Enter a five-digit ZIP code"
+              required
+            />
+          </div>
+          <fieldset>
+            <legend>Service location type *</legend>
+
+            <p class="help" id="location-help">
+              Where would you like the service performed? An exact street
+              address is not needed for this inquiry.
+            </p>
+
+            <label class="choice">
+              <input
+                type="radio"
+                name="location_type"
+                value="home"
+                aria-describedby="location-help"
+                required
+              />
+              Home
+            </label>
+
+            <label class="choice">
+              <input type="radio" name="location_type" value="workplace" />
+              Workplace
+            </label>
+
+            <label class="choice">
+              <input type="radio" name="location_type" value="other" />
+              Other location
+            </label>
+          </fieldset>
+        </fieldset>
+
+        <div class="field">
+          <label for="details"> Additional details (optional) </label>
+
+          <p class="help" id="details-help">
+            Tell us about any specific cleaning needs, vehicle quirks to
+            consider, or scheduling preferences. Maximum 240 characters. Do not
+            include sensitive personal information.
+          </p>
+
+          <textarea
+            id="details"
+            name="details"
+            rows="5"
+            maxlength="240"
+            aria-describedby="details-help"
+          ></textarea>
+        </div>
+
+        <div class="form-actions">
+          <p class="help" id="submission-help">
+            For classroom demonstration only. No appointment will actually be
+            scheduled and no information will be sent or stored.
+          </p>
+
+          <button type="submit" aria-describedby="submission-help">
+            Submit Detailing Request
+          </button>
+        </div>
+
+        <p id="result" role="status"></p>
+        <noscript
+          >Use this form to explore the fields. Enable JavaScript to preview the
+          confirmation.</noscript
+        >
+      </form>
+      <script>
+        document
+          .querySelector("form")
+          .addEventListener("submit", function (event) {
+            event.preventDefault();
+            document.getElementById("result").textContent =
+              "Practice request complete. No appointment was booked.";
+          });
+      </script>
+    </main>
+    <footer>Sit back and relax, we'll be in touch soon!</footer>
+  </body>
+</html>

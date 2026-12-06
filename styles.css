@@ -1,0 +1,141 @@
+:root {
+  --ink: #163639;
+  --accent: #086558;
+  --paper: #faf9f3;
+  color: var(--ink);
+  background: var(--paper);
+  font:
+    100%/1.55 "Work Sans",
+    Arial,
+    sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+header,
+footer {
+  background: var(--ink);
+  color: white;
+  padding: 1.25rem max(5vw, 1rem);
+}
+header,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+header {
+  justify-content: space-between;
+}
+header b {
+  font-size: 1.4rem;
+}
+nav a {
+  color: white;
+  padding: 0.35rem;
+}
+[aria-current] {
+  text-decoration-thickness: 3px;
+}
+main {
+  max-width: 53rem;
+  margin: auto;
+  padding: 2rem 1rem 4rem;
+}
+h1 {
+  line-height: 1.06;
+  font-size: clamp(2.4rem, 7vw, 4.8rem);
+  max-width: 16ch;
+}
+.action,
+button {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 0.7rem 1rem;
+  border: 0;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+figure {
+  margin: 2rem 0;
+  padding: 1rem;
+  background: #dcefe6;
+  border-radius: 1.5rem;
+}
+svg {
+  display: block;
+  width: 100%;
+  max-height: 14rem;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+caption,
+th,
+td {
+  text-align: left;
+  padding: 0.7rem;
+}
+td,
+th {
+  border-bottom: 1px solid #93a8a2;
+}
+fieldset {
+  min-width: 0;
+  margin: 1.4rem 0;
+  padding: 1rem;
+  border: 1px solid #889e95;
+}
+legend,
+label {
+  font-weight: bold;
+}
+.field {
+  margin: 1rem 0;
+}
+label {
+  display: block;
+}
+input,
+select,
+textarea {
+  max-width: 100%;
+  padding: 0.45rem;
+  font: inherit;
+}
+.skip {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  background: white;
+  padding: 0.5rem;
+  transform: translateY(-110%);
+}
+.skip:focus {
+  transform: none;
+}
+:focus-visible {
+  outline: 3px solid #c35a00;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .action {
+    transition: background-color 0.2s;
+  }
+  .action:hover {
+    background: #163639;
+  }
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
