@@ -22,25 +22,50 @@ footer {
   color: white;
   padding: 1.25rem max(5vw, 1rem);
 }
-header,
-nav {
+.site-header {
   display: flex;
-  align-items: center;
-  gap: 1rem;
   flex-wrap: wrap;
-}
-header {
+  align-items: center;
   justify-content: space-between;
+  gap: 1rem;
 }
-header b {
+
+.site-brand {
   font-size: 1.4rem;
 }
-nav a {
-  color: white;
-  padding: 0.35rem;
+
+#primary-nav {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 0.5rem;
 }
-[aria-current] {
+
+#primary-nav a {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+  color: white;
+  padding: 0.5rem;
+}
+
+#primary-nav a[aria-current="page"] {
   text-decoration-thickness: 3px;
+  font-weight: bold;
+}
+
+.menu-button {
+  min-height: 3rem;
+}
+
+.menu-button[hidden] {
+  display: none;
+}
+
+.site-header[data-enhanced="true"]
+  .menu-button[aria-expanded="false"]
+  + #primary-nav {
+  display: none;
 }
 main {
   max-width: 53rem;
@@ -139,4 +164,23 @@ figure img {
   display: block;
   width: 100%;
   height: auto;
+}
+
+@media (min-width: 800px) {
+  .site-header {
+    flex-wrap: nowrap;
+  }
+
+  #primary-nav,
+  .site-header[data-enhanced="true"]
+    .menu-button[aria-expanded="false"]
+    + #primary-nav {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+  }
+
+  .menu-button {
+    display: none;
+  }
 }

@@ -5,16 +5,32 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta http-equiv="Content-Security-Policy" content="form-action 'none'" />
     <title>Services | Lio’s Mobile Detailing</title>
+    <meta
+      name="description"
+      content="Compare exterior, interior, and full vehicle detailing services to determine which option fits your vehicle’s needs."
+    />
     <link rel="stylesheet" href="styles.css" />
+    <script src="navigation.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <header>
-      <b>Lio’s Mobile Detailing</b>
-      <nav aria-label="Main">
-        <a href="index.html">Home</a
-        ><a href="services.html" aria-current="page">Services</a
-        ><a href="request.html">Request service</a>
+    <header class="site-header">
+      <b class="site-brand">Lio’s Mobile Detailing</b>
+
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        hidden
+      >
+        Menu
+      </button>
+
+      <nav id="primary-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html" aria-current="page">Services</a>
+        <a href="request.html">Request service</a>
       </nav>
     </header>
     <main id="main">
@@ -25,21 +41,21 @@
         </caption>
         <thead>
           <tr>
-            <th>Service</th>
-            <th>Best fit</th>
+            <th scope="col">Service</th>
+            <th scope="col">Best fit</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th>Exterior</th>
+            <th scope="row">Exterior</th>
             <td>Road dust and buildup on the body and wheels.</td>
           </tr>
           <tr>
-            <th>Interior</th>
+            <th scope="row">Interior</th>
             <td>Dust, crumbs, or pet hair inside the cabin.</td>
           </tr>
           <tr>
-            <th>Full detail</th>
+            <th scope="row">Full detail</th>
             <td>Cleaning inside and out in one visit.</td>
           </tr>
         </tbody>
