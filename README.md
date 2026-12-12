@@ -122,3 +122,35 @@ Animation is treated as an optional enhancement.
 
 - MDN — JavaScript Guide
   https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+
+## Final Cross-Browser Testing
+
+| Test                                                    | Brave    | Chrome   |
+| ------------------------------------------------------- | -------- | -------- |
+| All three pages load correctly.                         | verified | verified |
+| All navigation links work.                              | verified | verified |
+| Current page is visually identified.                    | verified | verified |
+| 320px viewport — no horizontal overflow.                | verified | verified |
+| 1280px viewport — desktop layout works.                 | verified | verified |
+| 200% zoom — content remains usable.                     | verified | verified |
+| Keyboard Tab navigation works.                          | verified | verified |
+| Keyboard focus indicators are visible.                  | verified | verified |
+| Skip link works.                                        | verified | verified |
+| Menu opens with Enter and Space.                        | verified | verified |
+| Escape closes menu and returns focus.                   | verified | verified |
+| Required fields trigger validation.                     | verified | verified |
+| Invalid email and ZIP trigger validation.               | verified | verified |
+| Reduced-motion preference is respected.                 | verified | verified |
+| Navigation remains accessible with JavaScript disabled. | verified | verified |
+| Image and SVG load correctly.                           | verified | verified |
+
+## Final Code Validation
+
+| File          | Validator | Result |
+| ------------- | --------- | ------ |
+| index.html    | W3C HTML  | PASS   |
+| services.html | W3C HTML  | PASS   |
+| request.html  | W3C HTML  | PASS   |
+| styles.css    | W3C CSS   | PASS   |
+
+HTML & CSS passed validators with 0 errors
