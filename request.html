@@ -315,30 +315,14 @@
 
         <div class="form-actions">
           <p class="help" id="submission-help">
-            For classroom demonstration only. No appointment will actually be
-            scheduled and no information will be sent or stored.
+            Verify the accuracy of your details before submitting.
           </p>
 
           <button type="submit" aria-describedby="submission-help">
             Submit Detailing Request
           </button>
         </div>
-
-        <p id="result" role="status"></p>
-        <noscript
-          >Use this form to explore the fields. Enable JavaScript to preview the
-          confirmation.</noscript
-        >
       </form>
-      <script>
-        document
-          .querySelector("form")
-          .addEventListener("submit", function (event) {
-            event.preventDefault();
-            document.getElementById("result").textContent =
-              "Practice request complete. No appointment was booked.";
-          });
-      </script>
     </main>
     <footer>Sit back and relax, we'll be in touch soon!</footer>
   </body>
